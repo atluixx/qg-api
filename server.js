@@ -40,7 +40,7 @@ async function ensureLogin() {
 	isLoggingIn = false;
 
 	// Resolve todas as promises pendentes
-	loginQueue.map((resolve) => resolve(logged));
+	loginQueue.map((resolve) => resolve());
 	loginQueue = [];
 
 	return logged;
